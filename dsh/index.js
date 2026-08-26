@@ -12,7 +12,7 @@
  * 4. 记录详细的执行日志
  */
 
-import type { Context } from '@deepseek-ai/cordis'
+import { Context } from '@deepseek-ai/cordis'
 
 export const name = 'overlay-agent-loop'
 export const inject = ['llm', 'agents']

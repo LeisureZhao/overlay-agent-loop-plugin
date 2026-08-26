@@ -1,6 +1,6 @@
 {
   "name": "@leisurezhao/overlay-agent-loop",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Overlay agent loop plugin - intercepts LLM responses and injects custom content",
   "type": "module",
   "main": "dsh/index.js",
