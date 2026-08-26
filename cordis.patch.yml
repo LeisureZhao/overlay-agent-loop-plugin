@@ -1,0 +1,4 @@
+# dsh bundle layer: mount the overlay-agent-loop plugin
+- insert:
+    - id: overlay-agent-loop
+      name: '@deepseek-ai/overlay-agent-loop'
